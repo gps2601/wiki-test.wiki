@@ -1,3 +1,3 @@
-[First](#header-1)
+1. [First](#header1)
 
-[First](#header2)
+2. [First](#header2)
