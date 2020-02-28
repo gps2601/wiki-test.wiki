@@ -1,4 +1,4 @@
-# header-1
+# <a name="header1"></a>This is the first section
 * x
 * x
 * x
@@ -57,7 +57,7 @@
 * x
 
 
-# header2
+# <a name="header2"></a>This is the second section
 * x
 * x
 * x
